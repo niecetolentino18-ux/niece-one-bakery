@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Niece Bakery - fresh cakes, pastries and breads made daily with love.">
+  <title>Niece Bakery | Baked with Love, Served with Joy</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <nav class="navbar navbar-expand-lg fixed-top" id="mainNav">
+    <div class="container">
+      <a class="navbar-brand" href="#home"><span class="brand-mark">N</span>Niece Bakery <span class="d-none d-sm-inline">Bakery</span></a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu" aria-controls="navMenu" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navMenu">
+        <ul class="navbar-nav ms-auto mb-2 mb-lg-0 align-items-lg-center">
+          <li class="nav-item"><a class="nav-link active" href="#home">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="#products">Products</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+        </ul>
+        <a href="#contact" class="btn btn-gradient btn-sm ms-lg-3 mt-2 mt-lg-0">Order Now</a>
+      </div>
+    </div>
+  </nav>
+
+  <header class="hero" id="home">
+    <div class="container">
+      <div class="row align-items-center g-5">
+        <div class="col-lg-6">
+          <span class="hero-pill">Freshly baked every morning</span>
+          <h1>Baked with love,<br>served with joy.</h1>
+          <p>Soft cakes, buttery pastries and warm bread made from scratch every day. A little violet charm and a little pink sweetness in every bite.</p>
+          <div class="hero-actions">
+            <a href="#products" class="btn btn-gradient btn-lg">Explore Our Menu</a>
+            <a href="#contact" class="btn btn-outline-violet btn-lg">Contact Us</a>
+          </div>
+          <p class="hero-note mt-4 mb-0">Open daily · 7:00 AM – 8:00 PM · Free local delivery on orders over ₱500</p>
+        </div>
+        <div class="col-lg-6">
+          <img src="assets/hero-new.png" class="hero-image" alt="Bakery owner with an assortment of cakes, cupcakes and macarons">
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <section class="about" id="about">
+    <div class="container">
+      <div class="row align-items-center g-5">
+        <div class="col-lg-6 reveal">
+          <img src="assets/about.svg" class="about-image" alt="Illustration of the Niece Bakery storefront" loading="lazy">
+        </div>
+        <div class="col-lg-6 reveal">
+          <span class="eyebrow">About us</span>
+          <h2 class="section-title">A small bakery with a big heart</h2>
+          <p class="lead-custom mt-3">Niece Bakery started in a tiny home kitchen with one simple idea: everyone deserves a treat that tastes like it was made just for them.</p>
+          <p class="lead-custom">Today, we still bake in small batches using quality ingredients, careful hands, and a whole lot of love. Our mission is to make ordinary days feel a little sweeter.</p>
+          <ul class="about-list">
+            <li>Fresh batches baked every single morning</li>
+            <li>Real butter, real cream, no shortcuts</li>
+            <li>Friendly service and custom orders welcome</li>
+          </ul>
+          <div class="row g-3 mt-4">
+            <div class="col-4"><div class="stat-box"><strong>12</strong><span>Years baking</span></div></div>
+            <div class="col-4"><div class="stat-box"><strong>40+</strong><span>Sweet creations</span></div></div>
+            <div class="col-4"><div class="stat-box"><strong>4.9</strong><span>Customer rating</span></div></div>
+          </div>
+          <div class="accordion mt-4" id="faq">
+            <div class="accordion-item border-0 rounded-3 overflow-hidden">
+              <h3 class="accordion-header">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faqOne" aria-expanded="false" aria-controls="faqOne">Do you accept custom cake orders?</button>
+              </h3>
+              <div id="faqOne" class="accordion-collapse collapse" data-bs-parent="#faq">
+                <div class="accordion-body text-secondary">Yes! Message us at least two days ahead and we will design a cake for your celebration.</div>
+              </div>
+            </div>
+            <div class="accordion-item border-0 rounded-3 overflow-hidden mt-2">
+              <h3 class="accordion-header">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faqTwo" aria-expanded="false" aria-controls="faqTwo">Are your products available for delivery?</button>
+              </h3>
+              <div id="faqTwo" class="accordion-collapse collapse" data-bs-parent="#faq">
+                <div class="accordion-body text-secondary">We deliver locally every day. Orders over ₱500 get free delivery within the city.</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="products" id="products">
+    <div class="container">
+      <div class="text-center mx-auto reveal" style="max-width: 680px;">
+        <span class="eyebrow">Our menu</span>
+        <h2 class="section-title">Sweet picks, made fresh</h2>
+        <p class="lead-custom mx-auto">Choose from our most-loved treats. Every item is baked in small batches and ready to brighten your day.</p>
+      </div>
+
+      <div class="row row-cols-1 row-cols-sm-2 row-cols-lg-3 g-4 mt-4">
+        <div class="col reveal">
+          <article class="card product-card h-100">
+            <div class="product-img-wrap poster-wrap">
+              <button type="button" class="product-image-btn" data-bs-toggle="modal" data-bs-target="#productModal" data-name="Blueberry Cloud Cupcake" data-price="₱120" data-desc="Fluffy vanilla cupcake topped with berry cream and a fresh cherry. Baked fresh every morning." data-img="assets/product-cupcake.png" aria-label="View full Blueberry Cloud Cupcake image">
+                <img src="assets/product-cupcake.png" class="card-img-top" alt="Blueberry cloud cupcake" loading="lazy">
+                <span class="badge-bestseller">Bestseller</span>
+              </button>
+            </div>
+            <div class="card-body p-4 d-flex flex-column">
+              <h3 class="card-title h5">Blueberry Cloud Cupcake</h3>
+              <p class="card-text">Fluffy vanilla cupcake topped with berry cream and a fresh cherry.</p>
+              <div class="card-bottom mt-auto">
+                <span class="price">₱120</span>
+                <button type="button" class="btn btn-gradient" data-bs-toggle="modal" data-bs-target="#productModal" data-name="Blueberry Cloud Cupcake" data-price="₱120" data-desc="Fluffy vanilla cupcake topped with berry cream and a fresh cherry. Baked fresh every morning." data-img="assets/product-cupcake.png">Quick view</button>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div class="col reveal">
+          <article class="card product-card h-100">
+            <div class="product-img-wrap poster-wrap">
+              <button type="button" class="product-image-btn" data-bs-toggle="modal" data-bs-target="#productModal" data-name="Butter Croissant" data-price="₱95" data-desc="Golden, flaky layers with a rich buttery center. Perfect with your morning coffee." data-img="assets/product-croissant.png" aria-label="View full Butter Croissant image">
+                <img src="assets/product-croissant.png" class="card-img-top" alt="Butter croissant" loading="lazy">
+              </button>
+            </div>
+            <div class="card-body p-4 d-flex flex-column">
+              <span class="badge-soft align-self-start mb-2">Morning favorite</span>
+              <h3 class="card-title h5">Butter Croissant</h3>
+              <p class="card-text">Golden, flaky layers with a rich buttery center. Perfect with coffee.</p>
+              <div class="card-bottom mt-auto">
+                <span class="price">₱95</span>
+                <button type="button" class="btn btn-gradient" data-bs-toggle="modal" data-bs-target="#productModal" data-name="Butter Croissant" data-price="₱95" data-desc="Golden, flaky layers with a rich buttery center. Perfect with your morning coffee." data-img="assets/product-croissant.png">Quick view</button>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div class="col reveal">
+          <article class="card product-card h-100">
+            <div class="product-img-wrap poster-wrap">
+              <button type="button" class="product-image-btn" data-bs-toggle="modal" data-bs-target="#productModal" data-name="Sky Berry Cake Slice" data-price="₱165" data-desc="Vanilla sponge layered with cream and fresh berries, finished with our signature pink frosting." data-img="assets/product-cake.png" aria-label="View full Sky Berry Cake Slice image">
+                <img src="assets/product-cake.png" class="card-img-top" alt="Sky berry cake slice" loading="lazy">
+              </button>
+            </div>
+            <div class="card-body p-4 d-flex flex-column">
+              <span class="badge-soft align-self-start mb-2">Signature</span>
+              <h3 class="card-title h5">Sky Berry Cake Slice</h3>
+              <p class="card-text">Vanilla sponge layered with cream and berries, finished with pink frosting.</p>
+              <div class="card-bottom mt-auto">
+                <span class="price">₱165</span>
+                <button type="button" class="btn btn-gradient" data-bs-toggle="modal" data-bs-target="#productModal" data-name="Sky Berry Cake Slice" data-price="₱165" data-desc="Vanilla sponge layered with cream and fresh berries, finished with our signature pink frosting." data-img="assets/product-cake.png">Quick view</button>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div class="col reveal">
+          <article class="card product-card h-100">
+            <div class="product-img-wrap poster-wrap">
+              <button type="button" class="product-image-btn" data-bs-toggle="modal" data-bs-target="#productModal" data-name="Rose Sugar Cookie" data-price="₱70" data-desc="Soft, chewy cookie with chocolate chips and a hint of rose sweetness. Great with tea." data-img="assets/product-cookie.png" aria-label="View full Rose Sugar Cookie image">
+                <img src="assets/product-cookie.png" class="card-img-top" alt="Rose sugar cookie" loading="lazy">
+              </button>
+            </div>
+            <div class="card-body p-4 d-flex flex-column">
+              <span class="badge-soft align-self-start mb-2">Tea time</span>
+              <h3 class="card-title h5">Rose Sugar Cookie</h3>
+              <p class="card-text">Soft, chewy cookie with chocolate chips and a hint of rose sweetness.</p>
+              <div class="card-bottom mt-auto">
+                <span class="price">₱70</span>
+                <button type="button" class="btn btn-gradient" data-bs-toggle="modal" data-bs-target="#productModal" data-name="Rose Sugar Cookie" data-price="₱70" data-desc="Soft, chewy cookie with chocolate chips and a hint of rose sweetness. Great with tea." data-img="assets/product-cookie.png">Quick view</button>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div class="col reveal">
+          <article class="card product-card h-100">
+            <div class="product-img-wrap poster-wrap">
+              <button type="button" class="product-image-btn" data-bs-toggle="modal" data-bs-target="#productModal" data-name="Country Sourdough Loaf" data-price="₱210" data-desc="Slow-fermented loaf with a crisp crust and a soft, tangy inside. Baked fresh each morning." data-img="assets/product-bread.png" aria-label="View full Country Sourdough Loaf image">
+                <img src="assets/product-bread.png" class="card-img-top" alt="Country sourdough loaf" loading="lazy">
+              </button>
+            </div>
+            <div class="card-body p-4 d-flex flex-column">
+              <span class="badge-soft align-self-start mb-2">Fresh daily</span>
+              <h3 class="card-title h5">Country Sourdough Loaf</h3>
+              <p class="card-text">Slow-fermented loaf with a crisp crust and a soft, tangy inside.</p>
+              <div class="card-bottom mt-auto">
+                <span class="price">₱210</span>
+                <button type="button" class="btn btn-gradient" data-bs-toggle="modal" data-bs-target="#productModal" data-name="Country Sourdough Loaf" data-price="₱210" data-desc="Slow-fermented loaf with a crisp crust and a soft, tangy inside. Baked fresh each morning." data-img="assets/product-bread.png">Quick view</button>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div class="col reveal">
+          <article class="card product-card h-100">
+            <div class="product-img-wrap poster-wrap">
+              <button type="button" class="product-image-btn" data-bs-toggle="modal" data-bs-target="#productModal" data-name="Pink Macaron Box" data-price="₱280" data-desc="A dozen delicate macarons in blue, pink and cream. Packed in a gift-ready box." data-img="assets/product-macaron.png" aria-label="View full Pink Macaron Box image">
+                <img src="assets/product-macaron.png" class="card-img-top" alt="Pink macaron box" loading="lazy">
+              </button>
+            </div>
+            <div class="card-body p-4 d-flex flex-column">
+              <span class="badge-soft align-self-start mb-2">Gift box</span>
+              <h3 class="card-title h5">Pink Macaron Box</h3>
+              <p class="card-text">A dozen delicate macarons in blue, pink and cream. Great for gifting.</p>
+              <div class="card-bottom mt-auto">
+                <span class="price">₱280</span>
+                <button type="button" class="btn btn-gradient" data-bs-toggle="modal" data-bs-target="#productModal" data-name="Pink Macaron Box" data-price="₱280" data-desc="A dozen delicate macarons in blue, pink and cream. Packed in a gift-ready box." data-img="assets/product-macaron.svg">Quick view</button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact" id="contact">
+    <div class="container">
+      <div class="text-center mx-auto mb-5 reveal" style="max-width: 680px;">
+        <span class="eyebrow">Get in touch</span>
+        <h2 class="section-title">We'd love to hear from you</h2>
+        <p class="lead-custom mx-auto">Questions, custom orders, or just want to say hello? Send us a message and we'll reply soon.</p>
+      </div>
+      <div class="row g-4 align-items-start">
+        <div class="col-lg-4 reveal">
+          <div class="info-card">
+            <div class="info-icon">⌖</div>
+            <div><h6>Visit Us</h6><p>28 Blossom Street, Skyview Town, Metro City</p></div>
+          </div>
+          <div class="info-card">
+            <div class="info-icon">☎</div>
+            <div><h6>Call Us</h6><a href="tel:+639171234567">+63 917 123 4567</a></div>
+          </div>
+          <div class="info-card">
+            <div class="info-icon">✉</div>
+            <div><h6>Email Us</h6><a href="mailto:hello@niecebakery.com">hello@niecebakery.com</a></div>
+          </div>
+          <div class="info-card">
+            <div class="info-icon">◷</div>
+            <div><h6>Opening Hours</h6><p>Monday – Sunday · 7:00 AM – 8:00 PM</p></div>
+          </div>
+        </div>
+        <div class="col-lg-8 reveal">
+          <div class="form-card">
+            <h3 class="h4 mb-1">Send a message</h3>
+            <p class="text-secondary mb-4">Fill in the form below and our team will get back to you.</p>
+            <form id="contactForm" class="needs-validation" novalidate>
+              <div class="row g-3">
+                <div class="col-md-6">
+                  <label for="fullName" class="form-label">Full Name</label>
+                  <input type="text" class="form-control" id="fullName" name="fullName" placeholder="Juan Dela Cruz" required>
+                  <div class="invalid-feedback">Please enter your full name.</div>
+                </div>
+                <div class="col-md-6">
+                  <label for="email" class="form-label">Email Address</label>
+                  <input type="email" class="form-control" id="email" name="email" placeholder="you@example.com" required>
+                  <div class="invalid-feedback">Please enter a valid email address.</div>
+                </div>
+                <div class="col-12">
+                  <label for="subject" class="form-label">Subject</label>
+                  <input type="text" class="form-control" id="subject" name="subject" placeholder="How can we help?" required>
+                  <div class="invalid-feedback">Please enter a subject.</div>
+                </div>
+                <div class="col-12">
+                  <label for="message" class="form-label">Message</label>
+                  <textarea class="form-control" id="message" name="message" rows="5" placeholder="Tell us more about your order or question..." minlength="10" required></textarea>
+                  <div class="invalid-feedback">Please write at least 10 characters.</div>
+                </div>
+                <div class="col-12">
+                  <button type="submit" class="btn btn-gradient">Send Message</button>
+                </div>
+              </div>
+            </form>
+            <div id="formSuccess" class="alert alert-success border-0 mt-4 mb-0 d-none" role="alert">
+              <strong>Thank you!</strong> Your message has been sent. We'll get back to you soon.
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      <div class="row g-4 py-4">
+        <div class="col-lg-4 col-md-6">
+          <div class="footer-brand"><span class="brand-mark">N</span>Niece Bakery</div>
+          <p class="mt-3 pe-md-4">A little violet charm, a little pink sweetness, and a lot of love in everything we bake.</p>
+          <div class="d-flex gap-2 mt-3">
+            <a href="#contact" class="social-btn" aria-label="Instagram">IG</a>
+            <a href="#contact" class="social-btn" aria-label="Facebook">FB</a>
+            <a href="#contact" class="social-btn" aria-label="TikTok">TT</a>
+          </div>
+        </div>
+        <div class="col-lg-4 col-md-6">
+          <h5 class="mb-3">Quick Links</h5>
+          <ul class="list-unstyled footer-links">
+            <li class="mb-2"><a href="#home">Home</a></li>
+            <li class="mb-2"><a href="#about">About Us</a></li>
+            <li class="mb-2"><a href="#products">Products</a></li>
+            <li class="mb-2"><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+        <div class="col-lg-4 col-md-6">
+          <h5 class="mb-3">Find Us</h5>
+          <p class="mb-2">28 Blossom Street<br>Skyview Town, Metro City</p>
+          <p class="mb-2"><a href="tel:+639171234567">+63 917 123 4567</a></p>
+          <p><a href="mailto:hello@niecebakery.com">hello@niecebakery.com</a></p>
+        </div>
+      </div>
+      <div class="footer-bottom d-flex flex-column flex-sm-row justify-content-between gap-2">
+        <span>© <span id="year">2026</span> Niece Bakery. All rights reserved.</span>
+        <span>Made fresh daily with love.</span>
+      </div>
+    </div>
+  </footer>
+
+  <div class="modal fade" id="productModal" tabindex="-1" aria-labelledby="productModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title" id="productModalLabel">Product details</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body p-4">
+          <img id="modalImg" class="modal-img mb-3" src="assets/product-cupcake.png" alt="Selected product">
+          <h4 class="h5" id="modalName">Product name</h4>
+          <p class="text-secondary mb-2" id="modalDesc">Product description.</p>
+          <p class="product-modal-price mb-0" id="modalPrice">₱0</p>
+        </div>
+        <div class="modal-footer border-0 pt-0 px-4 pb-4">
+          <button type="button" class="btn btn-outline-violet" data-bs-dismiss="modal">Close</button>
+          <button type="button" class="btn btn-gradient" id="addToOrder">Add to Order</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast-container position-fixed bottom-0 end-0 p-3">
+    <div id="siteToast" class="toast align-items-center text-bg-white border-0" role="status" aria-live="polite" aria-atomic="true">
+      <div class="d-flex">
+        <div class="toast-body" id="toastText">Added to your order!</div>
+        <button type="button" class="btn-close me-2 m-auto" data-bs-dismiss="toast" aria-label="Close"></button>
+      </div>
+    </div>
+  </div>
+
+  <button type="button" class="back-to-top" id="backToTop" aria-label="Back to top">↑</button>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>

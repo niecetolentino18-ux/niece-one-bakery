@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" role="img" aria-label="Country sourdough loaf">
+  <ellipse cx="300" cy="330" rx="158" ry="14" fill="#e2c8f4" opacity="0.6"/>
+  <path d="M150 268c0-70 66-118 150-118s150 48 150 118c0 42-66 66-150 66s-150-24-150-66z" fill="#b79be8"/>
+  <path d="M170 258c0-56 56-96 130-96s130 40 130 96c0 30-54 50-130 50s-130-20-130-50z" fill="#d3a6ee"/>
+  <g stroke="#7b4db5" stroke-width="9" stroke-linecap="round" fill="none" opacity="0.7">
+    <path d="M220 200l34 34"/><path d="M270 178l34 34"/><path d="M320 178l34 34"/><path d="M370 200l34 34"/>
+  </g>
+  <g stroke="#f8e4f4" stroke-width="5" stroke-linecap="round" fill="none" opacity="0.85">
+    <path d="M216 194l34 34"/><path d="M266 172l34 34"/><path d="M316 172l34 34"/><path d="M366 194l34 34"/>
+  </g>
+  <path d="M190 286c44 24 176 24 220 0" stroke="#7b4db5" stroke-width="5" fill="none" opacity="0.5"/>
+</svg>

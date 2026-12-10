@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" role="img" aria-label="Butter croissant">
+  <ellipse cx="300" cy="330" rx="150" ry="14" fill="#e2c8f4" opacity="0.6"/>
+  <path d="M126 282C138 158 462 158 474 282c-42-44-94-62-174-62s-132 18-174 62z" fill="#b79be8"/>
+  <path d="M150 272c18-84 282-84 300 0-38-32-84-44-150-44s-112 12-150 44z" fill="#c79deb"/>
+  <g stroke="#7b4db5" stroke-width="4" stroke-linecap="round" opacity="0.75" fill="none">
+    <path d="M212 226c-10 18-12 42-6 62"/>
+    <path d="M258 214c-6 20-8 44-4 66"/>
+    <path d="M300 210v68"/>
+    <path d="M342 214c6 20 8 44 4 66"/>
+    <path d="M388 226c10 18 12 42 6 62"/>
+  </g>
+  <path d="M176 260c34-52 214-52 248 0" stroke="#f8e4f4" stroke-width="8" fill="none" stroke-linecap="round" opacity="0.7"/>
+  <path d="M126 282c-6 10-2 24 8 28 8 4 18 0 22-10" fill="#b79be8"/>
+  <path d="M474 282c6 10 2 24-8 28-8 4-18 0-22-10" fill="#b79be8"/>
+</svg>

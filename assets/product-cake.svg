@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" role="img" aria-label="Sky berry cake slice">
+  <defs>
+    <clipPath id="slice"><path d="M170 300L300 118l130 182z"/></clipPath>
+  </defs>
+  <ellipse cx="300" cy="316" rx="150" ry="16" fill="#e2c8f4" opacity="0.6"/>
+  <path d="M150 300h300c0 14-12 24-26 24H176c-14 0-26-10-26-24z" fill="#d8bdf2"/>
+  <g clip-path="url(#slice)">
+    <rect x="160" y="118" width="280" height="34" fill="#ffffff"/>
+    <rect x="160" y="152" width="280" height="44" fill="#ebc4e4"/>
+    <rect x="160" y="196" width="280" height="32" fill="#ffffff"/>
+    <rect x="160" y="228" width="280" height="48" fill="#e3afe9"/>
+    <rect x="160" y="276" width="280" height="30" fill="#d9a5e8"/>
+  </g>
+  <path d="M170 300L300 118l130 182z" fill="none" stroke="#6a38b4" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M170 300L300 118l130 182" fill="none" stroke="#a878df" stroke-width="2"/>
+  <circle cx="300" cy="110" r="20" fill="#e36fa8"/>
+  <circle cx="294" cy="104" r="6" fill="#ffffff" opacity="0.6"/>
+  <path d="M300 92c2-12 12-16 20-12" stroke="#6a38b4" stroke-width="4" fill="none" stroke-linecap="round"/>
+  <g fill="#ffffff" opacity="0.8"><circle cx="252" cy="172" r="5"/><circle cx="348" cy="172" r="5"/><circle cx="300" cy="212" r="5"/></g>
+</svg>

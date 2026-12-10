@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" role="img" aria-label="Blueberry cloud cupcake">
+  <ellipse cx="300" cy="350" rx="118" ry="14" fill="#e2c8f4" opacity="0.6"/>
+  <path d="M212 232h176l-18 96c-1 7-7 12-14 12H244c-7 0-13-5-14-12z" fill="#a878df"/>
+  <g stroke="#ffffff" stroke-width="3" opacity="0.55">
+    <path d="M238 244l9 86"/><path d="M270 246l5 84"/><path d="M302 246v84"/><path d="M334 246l-5 84"/><path d="M366 244l-9 86"/>
+  </g>
+  <path d="M214 232c-10-14-4-32 12-38-4-18 10-34 28-34 8-20 38-24 50-6 20-10 42 4 40 24 16 8 20 28 8 42-4 8-12 12-22 12z" fill="#ebc4e4"/>
+  <path d="M246 196c10-14 34-18 48-8 16-8 38 2 40 18-16-10-34-6-44 4-14-10-30-10-44-14z" fill="#ffffff" opacity="0.6"/>
+  <circle cx="300" cy="150" r="17" fill="#e36fa8"/>
+  <path d="M300 134c1-14 12-21 23-18" stroke="#6a38b4" stroke-width="5" fill="none" stroke-linecap="round"/>
+  <g fill="#6a38b4" opacity="0.7"><circle cx="262" cy="205" r="4"/><circle cx="340" cy="212" r="4"/><circle cx="308" cy="222" r="4"/></g>
+  <g fill="#ffffff"><circle cx="282" cy="210" r="3"/><circle cx="326" cy="190" r="3"/></g>
+</svg>

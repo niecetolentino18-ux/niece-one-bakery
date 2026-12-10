@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" role="img" aria-label="Rose sugar cookie">
+  <ellipse cx="300" cy="332" rx="122" ry="14" fill="#e2c8f4" opacity="0.6"/>
+  <circle cx="300" cy="206" r="118" fill="#c58fd9"/>
+  <circle cx="300" cy="200" r="108" fill="#d9a9ec"/>
+  <circle cx="300" cy="200" r="92" fill="#f5ddf6" opacity="0.55"/>
+  <g fill="#5b2c9e">
+    <circle cx="250" cy="160" r="11"/><circle cx="344" cy="170" r="13"/>
+    <circle cx="300" cy="232" r="12"/><circle cx="232" cy="226" r="9"/>
+    <circle cx="372" cy="238" r="9"/>
+  </g>
+  <g fill="#9b6fd0">
+    <circle cx="300" cy="150" r="9"/><circle cx="252" cy="252" r="8"/><circle cx="352" cy="122" r="8"/>
+  </g>
+  <path d="M256 196c12-20 34-22 46-6" stroke="#ffffff" stroke-width="7" fill="none" stroke-linecap="round" opacity="0.5"/>
+</svg>
